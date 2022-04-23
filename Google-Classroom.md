@@ -1,1 +1,1 @@
-Welcome to the Google-class-reengineering wiki!
+Google Classroom - система, которая упрощает процесс обмена файлами между преподавателем и учащемся. 
