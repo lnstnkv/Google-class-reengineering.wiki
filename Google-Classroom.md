@@ -10,4 +10,4 @@ Google Classroom - система, которая упрощает процес�
 
 [Курс](https://github.com/lnstnkv/Google-class-reengineering/wiki/Курс)
 
-[Задание]
+[Задание](https://github.com/lnstnkv/Google-class-reengineering/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5)
